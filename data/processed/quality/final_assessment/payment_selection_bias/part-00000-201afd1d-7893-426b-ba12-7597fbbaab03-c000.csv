@@ -1,0 +1,6 @@
+payment_type,payment_label,total_trips,zero_recorded_tip_trips,avg_recorded_tip_amount,eligible_tip_trips,share_of_cleaned_trips,zero_recorded_tip_rate
+0,Flex Fare,3691141,3061331,0.798,0,9.3098,82.9373
+1,Credit card,30148378,1678875,4.3486,30130709,76.0402,5.5687
+2,Cash,5270156,5269889,2.0E-4,0,13.2924,99.9949
+3,No charge,153853,153720,0.0063,0,0.388,99.9136
+4,Dispute,384404,384016,0.0136,0,0.9695,99.8991

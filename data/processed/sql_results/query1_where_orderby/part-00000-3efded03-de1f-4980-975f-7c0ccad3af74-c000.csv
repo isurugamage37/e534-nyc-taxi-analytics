@@ -1,0 +1,5 @@
+time_of_day,eligible_trips,avg_distance_miles,avg_tip_amount,avg_tip_percentage
+Evening,1722800,11.4705,9.8292,16.9426
+Afternoon,1856770,12.0851,10.6353,16.373
+Night,447208,11.1805,8.6302,15.7476
+Morning,1093215,11.4683,9.1925,15.1056

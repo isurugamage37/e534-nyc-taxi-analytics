@@ -1,0 +1,9 @@
+dataset_name,expected_rows,saved_rows,verification_status
+overall_statistics,1,1,PASSED
+monthly_statistics,12,12,PASSED
+distance_statistics,4,4,PASSED
+time_of_day_statistics,4,4,PASSED
+hourly_statistics,24,24,PASSED
+day_type_statistics,2,2,PASSED
+distance_time_statistics,16,16,PASSED
+pickup_location_statistics,263,263,PASSED

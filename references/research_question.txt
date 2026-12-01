@@ -1,0 +1,24 @@
+Research Question:
+
+Do longer NYC yellow taxi trips receive higher average
+tip percentages than shorter trips, and how does this
+relationship vary across pickup locations and times of day?
+
+Initial Prediction:
+
+I predict that longer taxi trips receive higher average
+tip percentages than shorter trips because passengers
+may perceive longer trips as requiring greater driver
+effort and service.
+
+Analysis Scope:
+
+The analysis will use NYC Yellow Taxi Trip Records
+from January through December 2024.
+
+Tipping analysis will focus on eligible credit-card
+transactions because cash tips are not reliably
+recorded in the dataset.
+
+The prediction will be evaluated using Spark SQL
+queries and dashboard visualizations.

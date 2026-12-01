@@ -1,0 +1,21 @@
+borough,location_id,pickup_zone,eligible_trips,avg_distance_miles,avg_tip_amount,avg_tip_percentage,zone_rank
+Bronx,247,West Concourse,2852,7.7526,2.4888,5.5967,1
+Bronx,119,Highbridge,1918,8.0685,1.3841,2.9276,2
+Bronx,168,Mott Haven/Port Morris,3024,6.9973,0.8698,2.7425,3
+Bronx,220,Spuyten Duyvil/Kingsbridge,1345,9.5896,0.6844,1.8318,4
+Bronx,208,Schuylerville/Edgewater Park,1017,10.6006,0.9274,1.4632,5
+Brooklyn,52,Cobble Hill,4336,4.3417,4.3785,17.2515,1
+Brooklyn,255,Williamsburg (North Side),7804,3.7802,4.1735,17.1942,2
+Brooklyn,66,DUMBO/Vinegar Hill,7393,4.6757,4.7027,16.299,3
+Brooklyn,256,Williamsburg (South Side),5561,4.0314,4.3589,15.9437,4
+Brooklyn,65,Downtown Brooklyn/MetroTech,14801,5.1337,4.3703,15.3834,5
+Manhattan,239,Upper West Side South,863522,2.1633,3.4566,18.4316,1
+Manhattan,151,Manhattan Valley,221184,2.3488,3.3635,18.4049,2
+Manhattan,24,Bloomingdale,67359,2.5943,3.5511,18.3692,3
+Manhattan,166,Morningside Heights,120390,2.8417,3.7189,18.2868,4
+Manhattan,142,Lincoln Square East,1013992,2.1741,3.4984,18.2652,5
+Queens,138,LaGuardia Airport,1087096,9.7734,10.4901,17.5834,1
+Queens,157,Maspeth,2962,6.2021,7.6524,17.4886,2
+Queens,70,East Elmhurst,128802,9.7038,10.1934,17.4376,3
+Queens,93,Flushing Meadows-Corona Park,13894,10.3253,10.3559,16.7324,4
+Queens,132,JFK Airport,1387870,16.7632,12.5426,16.4937,5

@@ -1,0 +1,5 @@
+distance_category,eligible_trips,avg_distance_miles,avg_duration,avg_tip_amount,avg_tip_percentage
+Short,16856646,1.1414,9.5282,2.7119,18.0055
+Medium,8154070,2.9616,19.0835,4.1973,17.3358
+Long,2539052,7.3209,28.783,7.3538,16.4803
+Very Long,2580941,15.9437,46.4142,12.3669,16.0024

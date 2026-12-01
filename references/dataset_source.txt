@@ -1,0 +1,41 @@
+Project: E534 Mini Project
+Dataset: NYC Yellow Taxi Trip Records
+
+Data Provider:
+New York City Taxi and Limousine Commission (TLC)
+
+Official Dataset Website:
+https://www.nyc.gov/site/tlc/about/tlc-trip-record-data.page
+
+Dataset Period:
+January 2024 - December 2024
+
+Primary Dataset:
+12 monthly Yellow Taxi Trip Record Parquet files
+
+Secondary Dataset:
+Taxi Zone Lookup Table (CSV)
+
+Total Downloaded Dataset Size:
+661 MB
+
+Raw Data Directory:
+data/raw/
+
+Primary Dataset Download Base URL:
+https://d37ci6vzurychx.cloudfront.net/trip-data/
+
+Taxi Zone Lookup URL:
+https://d37ci6vzurychx.cloudfront.net/misc/taxi_zone_lookup.csv
+
+Dataset Selection Rationale:
+The dataset contains real-world taxi trip records with
+temporal, geographical, numerical, and categorical
+attributes suitable for large-scale data processing,
+Spark SQL analysis, and dashboard visualization.
+
+The complete year of 2024 was selected to enable
+monthly and seasonal comparisons while avoiding the
+introduction of the new CBD congestion fee in 2025.
+
+The original raw dataset files are preserved unchanged.

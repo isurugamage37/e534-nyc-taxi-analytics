@@ -1,0 +1,22 @@
+metric,before_cleaning,after_cleaning
+Total records,41169720,39647932
+Exact duplicate records,4,0
+Missing values: VendorID,0,0
+Missing values: tpep_pickup_datetime,0,0
+Missing values: tpep_dropoff_datetime,0,0
+Missing values: passenger_count,4091232,3691141
+Missing values: trip_distance,0,0
+Missing values: RatecodeID,4091232,3691141
+Missing values: store_and_fwd_flag,4091232,3691141
+Missing values: PULocationID,0,0
+Missing values: DOLocationID,0,0
+Missing values: payment_type,0,0
+Missing values: fare_amount,0,0
+Missing values: extra,0,0
+Missing values: mta_tax,0,0
+Missing values: tip_amount,0,0
+Missing values: tolls_amount,0,0
+Missing values: improvement_surcharge,0,0
+Missing values: total_amount,0,0
+Missing values: congestion_surcharge,4091232,3691141
+Missing values: Airport_fee,4091232,3691141

@@ -1,0 +1,53 @@
+# Python virtual environments
+.venv/
+venv/
+
+# Python generated files
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Large datasets
+data/raw/*.parquet
+data/processed/cleaned/
+
+# Backups and temporary files
+backups/
+*.bak
+*.before_header_fix
+*.tmp
+
+# Execution logs
+logs/
+*.log
+
+# Spark generated files
+spark-warehouse/
+metastore_db/
+derby.log
+
+# Spark output metadata
+_SUCCESS
+.*.crc
+_started_*
+_committed_*
+
+# Local operating system files
+.DS_Store
+Thumbs.db
+
+# IDE configuration
+.idea/
+.vscode/
+
+# Credentials and secrets
+.env
+.env.*
+.streamlit/secrets.toml
+*.pem
+*.key
+
+# Local report and screenshot directories
+report/
+screenshots/

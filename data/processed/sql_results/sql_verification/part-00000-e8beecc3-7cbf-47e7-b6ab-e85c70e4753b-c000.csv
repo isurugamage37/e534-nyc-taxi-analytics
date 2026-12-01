@@ -1,0 +1,6 @@
+query_name,expected_rows,saved_rows,verification_status
+query1_where_orderby,4,4,PASSED
+query2_groupby_having,4,4,PASSED
+query3_case_when,16,16,PASSED
+query4_geographic_join,16,16,PASSED
+query5_window_ranking,20,20,PASSED

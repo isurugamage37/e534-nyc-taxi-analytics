@@ -1,0 +1,17 @@
+borough,distance_category,eligible_trips,avg_distance_miles,avg_tip_amount,avg_tip_percentage
+Bronx,Short,5004,1.1019,0.573,2.8091
+Bronx,Medium,9989,3.4461,0.3173,1.2684
+Bronx,Long,18509,7.5245,0.4942,1.1206
+Bronx,Very Long,26479,14.6965,0.3982,0.5264
+Brooklyn,Short,56090,1.1498,1.2771,9.1965
+Brooklyn,Medium,85138,3.3153,1.5688,6.4983
+Brooklyn,Long,69861,7.1147,2.0269,5.02
+Brooklyn,Very Long,52020,14.5107,1.6366,2.2744
+Manhattan,Short,16696503,1.1426,2.7041,18.0498
+Manhattan,Medium,7912437,2.947,4.2239,17.4968
+Manhattan,Long,1616779,6.7641,6.7727,16.9224
+Manhattan,Very Long,709349,15.0514,12.6694,16.3647
+Queens,Short,48225,0.7872,6.9128,15.0769
+Queens,Medium,121327,3.6193,4.6236,15.7726
+Queens,Long,823523,8.424,9.0941,16.9221
+Queens,Very Long,1782204,16.3608,12.7357,16.4858

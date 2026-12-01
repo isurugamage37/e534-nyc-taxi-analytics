@@ -1,0 +1,6 @@
+ethical_issue,description,mitigation
+Payment selection bias,Cash tips are not reliably recorded.,Analyze eligible credit-card trips only and disclose the excluded population.
+Geographical representation bias,Yellow taxi trips are unevenly distributed across pickup locations.,Report group sample sizes and use minimum observation thresholds.
+Data cleaning bias,Outlier removal may exclude legitimate trips.,"Document thresholds, sequential removal counts and sensitivity analysis."
+Privacy,Detailed timestamps and locations may reveal individual travel patterns.,Publish aggregated statistics rather than individual trip records.
+Misinterpretation,Observed associations do not establish causation.,Distinguish descriptive findings from unverified explanations.

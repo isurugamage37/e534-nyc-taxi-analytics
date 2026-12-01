@@ -1,0 +1,13 @@
+stage,cleaning_rule,records_before,records_removed,records_after
+1,Exact duplicate records,41169720,4,41169716
+2,Missing timestamps,41169716,0,41169716
+3,Pickup outside 2024,41169716,56,41169660
+4,Non-positive trip duration,41169660,13510,41156150
+5,Trip duration above 120 minutes,41156150,41832,41114318
+6,Invalid or non-positive distance,41114318,764372,40349946
+7,Trip distance above 50 miles,40349946,5628,40344318
+8,Invalid or non-positive fare,40344318,685999,39658319
+9,Fare amount above 500 dollars,39658319,36,39658283
+10,Invalid or non-positive total amount,39658283,43,39658240
+11,Invalid or negative tip amount,39658240,0,39658240
+12,Invalid or excessive average speed,39658240,10308,39647932

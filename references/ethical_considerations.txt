@@ -1,0 +1,55 @@
+E534 Big Data Applications - Mini Project
+NYC Yellow Taxi Trip Analysis
+
+1. Payment Selection Bias
+
+Cash tips are not reliably recorded in the NYC taxi dataset.
+Consequently, recorded cash tips cannot be treated as a
+reliable representation of actual passenger tipping behavior.
+
+Mitigation:
+The tipping analysis is restricted to eligible credit-card
+transactions. The excluded population is explicitly reported.
+The results are not generalized to all payment methods.
+
+2. Geographical Representation Bias
+
+Yellow taxi trips are unevenly distributed across NYC boroughs
+and pickup zones. Some geographical areas have substantially
+more observations than others.
+
+Mitigation:
+Report sample sizes alongside average tipping percentages.
+Apply minimum observation thresholds to geographical
+comparisons and pickup-zone rankings. Avoid drawing
+conclusions about the generosity of residents.
+
+3. Data Cleaning Bias
+
+The selected outlier thresholds may remove legitimate trips
+alongside erroneous observations.
+
+Mitigation:
+Document all cleaning thresholds, sequential removal counts,
+and the sensitivity analysis for average speed filtering.
+
+4. Privacy
+
+Detailed trip timestamps and pickup and drop-off locations
+may reveal individual travel patterns when combined with
+other information.
+
+Mitigation:
+Publish aggregated statistics instead of individual trip
+records. Avoid displaying exact individual trip timestamps
+or attempting to identify passengers.
+
+5. Interpretation and Responsible Reporting
+
+The analysis identifies statistical associations between
+trip distance, pickup time, location, and recorded tips.
+It does not establish causal relationships.
+
+Mitigation:
+Clearly distinguish observed findings from possible
+explanations and acknowledge the limitations of the dataset.

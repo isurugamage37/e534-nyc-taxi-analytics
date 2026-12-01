@@ -1,0 +1,2 @@
+total_trips,eligible_tip_trips,avg_distance_miles,avg_duration_minutes,avg_speed_mph,avg_fare_amount,total_fare_amount,avg_total_amount,total_recorded_amount,avg_eligible_tip_amount,avg_tip_percentage,zero_tip_trips,high_tip_trips,eligible_trip_percentage,zero_tip_percentage,high_tip_percentage
+39647932,30130709,3.408804983321568,16.863101474413984,10.881339349178713,19.742026931190797,7.827305413100214E8,28.569463219448632,1.1327201350012004E9,4.3320638193409735,17.524124280848945,1678875,17365021,75.99566353170702,5.5719730989403535,57.63230131756939

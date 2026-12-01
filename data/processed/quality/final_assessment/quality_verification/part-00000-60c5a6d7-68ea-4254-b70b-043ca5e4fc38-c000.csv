@@ -1,0 +1,7 @@
+dataset_name,expected_rows,saved_rows,verification_status
+final_quality_summary,21,21,PASSED
+verified_missing_values,19,19,PASSED
+verified_cleaning_stages,12,12,PASSED
+payment_selection_bias,5,5,PASSED
+geographical_representation_bias,8,8,PASSED
+ethical_considerations,5,5,PASSED
