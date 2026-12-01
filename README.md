@@ -550,7 +550,14 @@ the original development environment.
 
 ### Public Dashboard
 
-The public dashboard URL will be added after deployment.
+The interactive dashboard is deployed on Streamlit Community Cloud.
+
+**Live Dashboard:**
+
+https://e534-nyc-taxi-analytics.streamlit.app
+
+The dashboard uses precomputed analytical CSV files and does
+not require a running Spark session or Jetstream2 instance.
 
 ## 16. References
 
