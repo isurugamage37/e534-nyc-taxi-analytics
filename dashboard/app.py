@@ -1388,8 +1388,7 @@ st.caption(
 )
 
 st.caption(
-    "Source: NYC Taxi and Limousine Commission. "
-    "All visualizations use aggregated processed data. "
-    "Observed relationships are descriptive "
-    "and do not establish causation."
+    "Source: NYC Taxi and Limousine Commission (TLC). "
+    "All charts use summarized data. "
+    "The results show observed patterns in taxi trips and tipping behavior."
 )
