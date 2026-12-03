@@ -5,8 +5,6 @@ Data source:
 NYC Taxi and Limousine Commission (TLC)
 January - December 2024
 
-All visualizations use processed PySpark outputs.
-No individual trip records are loaded by this dashboard.
 """
 
 from pathlib import Path
